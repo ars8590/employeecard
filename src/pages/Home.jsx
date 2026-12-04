@@ -5,6 +5,7 @@ function Home({ employees }) {
     
     return (
         <>
+        <h1 className="text-center mt-4">Employee Directory</h1>
         <Container>
           <Row>
     {employees.map((employee) => (

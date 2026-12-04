@@ -1,4 +1,5 @@
 import { Col, Card } from "react-bootstrap";
+import "./EmployeeCard.css";
 
 function EmployeeCard({ employee }) {
     return (
